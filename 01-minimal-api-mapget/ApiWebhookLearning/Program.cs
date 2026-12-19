@@ -73,6 +73,11 @@ public class Person
     public string? Department {get; set;}
 }
 
+public class PersonDto{
+    public int Id {get; set;}
+    public string? Name {get; set;}
+    public string? Department {get; set;}
+}
 
 record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
 {
